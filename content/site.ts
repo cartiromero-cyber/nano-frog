@@ -11,3 +11,7 @@ export const PRICING_LINE =
   "Every roof is different. Pricing is determined after your Roof Health Assessment.";
 export const PRICING_SUBLINE =
   "Most qualifying roofs cost significantly less than replacement.";
+
+// Campaign pages (/roof-repair, /second-opinion, /roof-preservation, /privacy) stay out of
+// search results until the founder approves them AND liability insurance is in force.
+export const CAMPAIGN_PAGES_PUBLIC = process.env.NEXT_PUBLIC_CAMPAIGN_PAGES_PUBLIC === "true";

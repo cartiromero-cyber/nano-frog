@@ -1,13 +1,15 @@
 import type { AssessmentFields, InsuranceFields, BaseLeadFields } from "@/types";
 
 const emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const phoneRe = /[0-9]{7,}/;
+// Accept any normal formatting: 478-555-0100, (478) 555-0100, +1 478 555 0100.
+// (The old pattern needed 7 digits in a row, so it rejected every formatted number.)
+const validPhone = (v: unknown) => { const n = String(v ?? "").replace(/\D/g, "").length; return n >= 10 && n <= 15; };
 
 type Check = { valid: boolean; errors: Record<string, string> };
 
 function base(data: Partial<BaseLeadFields>, errors: Record<string, string>) {
   if (!data.name || data.name.trim().length < 2) errors.name = "Please enter your name.";
-  if (!data.phone || !phoneRe.test(String(data.phone))) errors.phone = "Please enter a valid phone number.";
+  if (!validPhone(data.phone)) errors.phone = "Please enter a phone number with area code.";
   if (!data.email || !emailRe.test(String(data.email))) errors.email = "Please enter a valid email address.";
 }
 
@@ -16,7 +18,7 @@ function base(data: Partial<BaseLeadFields>, errors: Record<string, string>) {
 export function validateAssessment(data: Partial<AssessmentFields>): Check {
   const errors: Record<string, string> = {};
   if (!data.name || data.name.trim().length < 2) errors.name = "Please enter your name.";
-  if (!data.phone || !phoneRe.test(String(data.phone))) errors.phone = "Please enter a valid phone number.";
+  if (!validPhone(data.phone)) errors.phone = "Please enter a phone number with area code.";
   if (!data.address || data.address.trim().length < 5) errors.address = "Please enter the property address.";
   if (!data.email || !emailRe.test(String(data.email))) errors.email = "Please enter a valid email address.";
   return { valid: Object.keys(errors).length === 0, errors };

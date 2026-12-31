@@ -1,23 +1,26 @@
 import type { Lead } from "@/types";
 
 /**
- * Send an internal notification when a new lead arrives.
- * No-op until RESEND_API_KEY + LEAD_NOTIFY_EMAIL are configured, so the app runs
- * without email set up. Swap Resend for any provider you prefer (see DEPLOYMENT.md).
+ * Email is SECONDARY (zero-loss lead contract): a notification failure must
+ * never erase or invalidate a persisted lead. Both senders now return a typed
+ * outcome so routes can record NOTIFICATION_SENT / _FAILED / _SKIPPED in the
+ * durable lead_events audit trail instead of failures vanishing into logs.
  */
+export type EmailOutcome = { status: "sent" | "failed" | "skipped"; detail?: string };
+
 /**
  * Change 014 (approved, simple): booking confirmation to the homeowner when they
- * provided an email. Same env-gated pattern — a no-op until Resend is configured.
+ * provided an email. Env-gated — "skipped" until Resend is configured.
  */
-export async function sendBookingConfirmation(lead: Lead): Promise<void> {
+export async function sendBookingConfirmation(lead: Lead): Promise<EmailOutcome> {
   const key = process.env.RESEND_API_KEY;
   const email = (lead.data as { email?: string }).email;
   if (!key || !email) {
     console.log("[EMAIL:confirmation-skipped]", lead.id);
-    return;
+    return { status: "skipped", detail: !key ? "RESEND_API_KEY not set" : "no homeowner email" };
   }
   try {
-    await fetch("https://api.resend.com/emails", {
+    const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
       body: JSON.stringify({
@@ -33,8 +36,15 @@ export async function sendBookingConfirmation(lead: Lead): Promise<void> {
           "If you need a new roof, we'll tell you.\n\n— Elytra Shield · Roof Preservation",
       }),
     });
+    if (!res.ok) {
+      const body = await res.text().catch(() => "");
+      console.error("[EMAIL:confirmation-failed]", res.status, body.slice(0, 200));
+      return { status: "failed", detail: `Resend HTTP ${res.status}` };
+    }
+    return { status: "sent" };
   } catch (err) {
     console.error("[EMAIL:error]", err);
+    return { status: "failed", detail: err instanceof Error ? err.message : "unknown error" };
   }
 }
 
@@ -42,14 +52,15 @@ export async function sendBookingConfirmation(lead: Lead): Promise<void> {
  * Instant internal lead notification (owner audit request): fires immediately from the
  * /api/leads/assessment route with (1) a branded HTML body showing every captured field
  * and (2) an Elytra Shield–branded PDF attachment (lib/leadPdf.ts) for download/filing.
- * Env-gated as before: no-op until RESEND_API_KEY + LEAD_NOTIFY_EMAIL are set.
+ * Env-gated: "skipped" until RESEND_API_KEY + LEAD_NOTIFY_EMAIL are set.
+ * Accepts an optional customer reference for subject-line traceability.
  */
-export async function sendLeadNotification(subject: string, lead: Lead): Promise<void> {
+export async function sendLeadNotification(subject: string, lead: Lead, reference?: string): Promise<EmailOutcome> {
   const key = process.env.RESEND_API_KEY;
   const to = process.env.LEAD_NOTIFY_EMAIL;
   if (!key || !to) {
     console.log("[EMAIL:skipped]", subject, lead.id);
-    return;
+    return { status: "skipped", detail: !key ? "RESEND_API_KEY not set" : "LEAD_NOTIFY_EMAIL not set" };
   }
   const d = lead.data as { name?: string; phone?: string; email?: string; address?: string };
   const esc = (s?: string) => String(s ?? "—").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
@@ -74,24 +85,32 @@ export async function sendLeadNotification(subject: string, lead: Lead): Promise
     row("PROPERTY ADDRESS", d.address) +
     row("RECEIVED", new Date(lead.createdAt).toLocaleString()) +
     row("LEAD ID", lead.id) +
+    (reference ? row("REFERENCE", reference) : "") +
     `</table>` +
     `<div style="font-size:10px;color:#5C6F7E;margin-top:14px">No photo, no score · Inspectors are never paid on treatment sales · The homeowner receives the entire score.</div>` +
     `</div></div>`;
   try {
     const { buildLeadPdfBase64 } = await import("./leadPdf");
-    await fetch("https://api.resend.com/emails", {
+    const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${key}`, "Content-Type": "application/json" },
       body: JSON.stringify({
         from: process.env.LEAD_FROM_EMAIL || "leads@elytrashield.us",
         to,
-        subject,
+        subject: reference ? `${subject} [${reference}]` : subject,
         html,
-        text: `New ${lead.type} lead (${lead.id})\n\n` + JSON.stringify(lead.data, null, 2),
+        text: `New ${lead.type} lead (${lead.id})${reference ? ` ref ${reference}` : ""}\n\n` + JSON.stringify(lead.data, null, 2),
         attachments: [{ filename: `elytra-lead-${lead.id.slice(0, 8)}.pdf`, content: buildLeadPdfBase64(lead) }],
       }),
     });
+    if (!res.ok) {
+      const body = await res.text().catch(() => "");
+      console.error("[EMAIL:notify-failed]", res.status, body.slice(0, 200));
+      return { status: "failed", detail: `Resend HTTP ${res.status}` };
+    }
+    return { status: "sent" };
   } catch (err) {
     console.error("[EMAIL:error]", err);
+    return { status: "failed", detail: err instanceof Error ? err.message : "unknown error" };
   }
 }
