@@ -27,8 +27,23 @@ export async function sendBookingConfirmation(lead: Lead): Promise<EmailOutcome>
         from: process.env.LEAD_FROM_EMAIL || "leads@elytrashield.us",
         to: email,
         subject: "Your free Roof Health Assessment — request received",
+        html:
+          `<div style="background:#F2F7FA;padding:24px 10px;font-family:Inter,Arial,sans-serif;color:#16314A">` +
+          `<div style="max-width:560px;margin:auto;background:#fff;border:1px solid #E2EBF1;border-radius:14px;overflow:hidden">` +
+          `<div style="background:#0B1320;border-bottom:4px solid #39B54A;padding:16px 22px">` +
+          `<table style="border-collapse:collapse"><tr>` +
+          `<td style="padding-right:12px"><img src="${(process.env.NEXT_PUBLIC_SITE_URL || "https://elytrashield.us")}/assets/elytra-shield-icon.png" width="42" height="42" alt="Elytra Shield" style="display:block;border-radius:8px" /></td>` +
+          `<td><div style="color:#fff;font-size:19px;font-weight:800;letter-spacing:.02em">ELYTRA SHIELD</div>` +
+          `<div style="color:#39B54A;font-size:9px;letter-spacing:.28em;margin-top:2px">ROOF PRESERVATION</div></td>` +
+          `</tr></table></div>` +
+          `<div style="padding:28px 24px;font-size:16px;line-height:1.55">` +
+          `<h1 style="font:800 26px/1.2 Montserrat,Arial,sans-serif;color:#0B1320;margin:0 0 14px">We received your request.</h1>` +
+          `<p style="margin:0 0 22px">Thanks for requesting a free Roof Health Assessment. We’ll call or text within <strong>one business day</strong> to confirm a time that works for you.</p>` +
+          `<div style="background:#F2F7FA;border-left:4px solid #39B54A;padding:16px 18px"><strong>What to expect</strong><br>The visit takes about 30 minutes. You’ll get a written Roof Health Report™ to keep, whatever we find.</div>` +
+          `<p style="margin:22px 0 0">If you need a new roof, we’ll tell you.</p></div>` +
+          `<div style="padding:18px 24px;border-top:1px solid #E2EBF1;font-size:14px"><strong>Protect What Protects Your Home.</strong><br><a style="color:#2E6FB7" href="https://elytrashield.us/">elytrashield.us</a></div></div></div>`,
         text:
-          "Thanks for booking a free Elytra Shield Roof Health Assessment.\n\n" +
+          "Thanks for requesting a free Elytra Shield Roof Health Assessment.\n\n" +
           "What happens next:\n" +
           "1. We'll call or text within one business day to confirm your assessment window.\n" +
           "2. The visit takes about 30 minutes.\n" +
