@@ -6,15 +6,15 @@ export default function SavingsSection() {
  <div class="sv-grid">
  <div>
  <span class="eyebrow">Preserve Before You Replace</span>
- <h2 class="sv-h">Preserve Before You Replace.</h2>
- <p class="sv-lead">A full asphalt roof replacement commonly costs thousands of dollars and can become one of the most expensive maintenance decisions a homeowner faces. Elytra Shield gives qualifying roofs another option. Instead of jumping straight to replacement, we inspect, score, and preserve roofs that still have usable life remaining. For the right roof, preservation may help delay premature replacement, protect the existing roof system, and give homeowners a clearer plan.</p>
- <ul class="sv-list"><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 6"/></svg></span><span>Potentially delay premature replacement</span></li><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 6"/></svg></span><span>Protect qualifying shingles from continued exposure</span></li><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 6"/></svg></span><span>Gain peace of mind with a documented Roof Health Report™</span></li><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 6"/></svg></span><span>Keep more money in your pocket now</span></li></ul>
+ <h2 class="sv-h">Keep the roof that you already have.</h2>
+ <p class="sv-lead">If one section is damaged and the rest is sound, a combined repair and preservation plan may make sense. If the damage is widespread, we’ll explain why replacement may be the better investment.</p>
+ <ul class="sv-list"><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 6"/></svg></span><span>Potentially delay premature replacement</span></li><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 6"/></svg></span><span>Understand how much of your roof is affected</span></li><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 6"/></svg></span><span>Gain peace of mind with a documented Roof Health Report™</span></li><li><span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 6"/></svg></span><span>Compare the scope of each estimate</span></li></ul>
  <div class="sv-cta">
  <a class="btn btn-g" href="/book">Schedule Free Roof Health Assessment
  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
  <span class="sv-sec">Start with an inspection before making a replacement decision.</span>
  </div>
- <p class="sv-note">Roof replacement costs vary widely by roof size, material, slope, labor, and local market. Published 2026 estimates commonly place asphalt roof replacement in the thousands to tens of thousands of dollars. Inspection required; replacement may still be necessary.</p>
+ <p class="sv-note">Compare written scopes for the same roof. Ask about access, damaged decking, exclusions and any extra costs.</p>
  </div>
  <div>
  <div class="mh-panel">

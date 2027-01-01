@@ -9,8 +9,8 @@ export default function WhyElytraShield() {
  <div class="wrap qsplit">
  <div class="reveal">
  <span class="eyebrow">Why Elytra Shield</span>
- <h2 style="margin:16px 0 14px">Preservation-first. By conviction, not convenience.</h2>
- <p class="muted">Elytra Shield exists because of a frustrating pattern: roofs replaced years before they need to be, by an industry that only gets paid when you replace. We built the opposite &mdash; a company that starts with an assessment and a score, not a quote, and that treats &ldquo;you don&rsquo;t need us yet&rdquo; as a perfectly good outcome.</p>
+ <h2 style="margin:16px 0 14px">Why we look beyond the damaged shingle.</h2>
+ <p class="muted">You may have two very different estimates for the same leak. We started Elytra Shield to help homeowners understand what each option solves and what it leaves unresolved.</p>
  <p class="muted" style="margin-top:12px">The name is a promise. Elytra are the hardened cases that shield a beetle&rsquo;s wings &mdash; nature&rsquo;s armor for the part that matters most. That&rsquo;s the whole job: a protective layer over what protects your home.</p>
  <!-- TODO(owner): founder name, photo, and license/insurance details go here -->
  </div>
@@ -19,8 +19,8 @@ export default function WhyElytraShield() {
  <div class="inner">
  <div class="big">The inspection experience</div>
  <ul class="qcheck" style="margin-top:14px">
- <li><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>About 30 minutes,</b> photo-documented from the roof, not the driveway.</div></li>
- <li><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>A measured score</b> from the factors that actually determine candidacy.</div></li>
+ <li><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>Photos</b> of the areas we can safely inspect.</div></li>
+ <li><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>A measured score</b> to help explain the condition of your roof.</div></li>
  <li><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>An honest verdict</b> &mdash; preserve, monitor, or replace &mdash; explained in plain English.</div></li>
  <li><span class="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span><div><b>The report is yours to keep,</b> whatever you decide. No pressure, no obligation.</div></li>
  </ul>

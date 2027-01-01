@@ -8,17 +8,18 @@ export default function Hero() {
  <div class="hgrid">
  <div>
  <span class="eyebrow lt">Protect What Protects Your Home.™</span>
- <h1>Keep the Roof You <em>Already Paid For.</em></h1>
- <p class="sub">Elytra Shield helps homeowners get the maximum life from the roof they already own — through roof health assessments, preservation systems, and annual roof intelligence. It starts with the free assessment that can save you from a five-figure mistake.</p>
+ <h1>Keep the roof <em>that you already have.</em></h1>
+ <p class="sub">A leak in one room. A quote for a whole new roof. We’ll show you whether repair and preservation make sense for your home.</p>
+ <p class="sub">Serving Middle Georgia, including Macon and Warner Robins. We offer one combined plan for eligible shingle roofs. No standalone repairs or emergency dispatch.</p>
  <div class="cta-row">
- <a class="btn btn-g btn-pulse" href="/book">Get Your Free Roof Health Assessment
+ <a class="btn btn-g btn-pulse" href="/book">Request My Free Assessment
  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
- <a class="btn btn-o" href="/sample-report">View Sample Assessment</a>
+ <a class="btn btn-o" href="/sample-report">See a Sample Report</a>
  </div>
  <div class="htrust">
- <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Free: Roof Health Score™, photos &amp; written verdict — yours to keep</span>
- <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Preserve · Monitor · Replace — if you need a roofer, we'll say so</span>
- <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Roof Passport™ — your roof's permanent record, started free</span>
+ <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Photos of the problem area</span>
+ <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Your Roof Health Score™</span>
+ <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> A written report you keep, even if you hire someone else</span>
  </div>
  </div>
  <div class="reveal">

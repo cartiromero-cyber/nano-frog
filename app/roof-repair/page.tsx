@@ -3,29 +3,29 @@ import LandingPage from "@/components/LandingPage";
 import { CAMPAIGN_PAGES_PUBLIC } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: "Roof Leak Repair in Warner Robins and Macon — Elytra Shield",
-  description: "Roof leaking? Find out what is wrong before you pay for a new roof. Photos, a plain explanation and one written price.",
+  title: "Roof Leak Repair & Preservation in Warner Robins and Macon — Elytra Shield",
+  description: "See whether a leak calls for a simple repair, combined repair and preservation, or replacement. Get photos and a written recommendation in Middle Georgia.",
   robots: { index: CAMPAIGN_PAGES_PUBLIC, follow: true },
 };
 
 export default function Page() {
   return <LandingPage c={{
-    eyebrow: "Roof leak repair · Middle Georgia",
-    title: "Roof leaking? Find out what’s wrong before you replace it.",
-    intro: "We look for the cause, photograph it, and give you one written price to repair it. If a repair isn’t the right answer, we’ll tell you that too.",
+    eyebrow: "Roof leak repair & preservation · Middle Georgia",
+    title: "Keep the roof that you already have.",
+    intro: "Does the same ceiling stain come back every time it rains? Before you commit to a new roof, let’s look at where water may be getting in and how much of the roof is still sound.",
     points: [
-      { bold: "Photos of the problem.", text: "You see what we see." },
-      { bold: "One written price.", text: "You approve it before any work begins." },
-      { bold: "Repair on its own.", text: "You never have to buy anything else." },
+      { bold: "Water coming in now?", text: "Seek immediate local help. We don’t provide emergency dispatch. Don’t wait for a form reply." },
+      { bold: "One combined plan.", text: "For eligible asphalt shingle roofs, we pair targeted repair with preservation of the existing shingles. We don’t sell repairs separately." },
+      { bold: "A written second opinion.", text: "Bring your insurer’s repair estimate or a replacement quote. We’ll compare it with the photos and explain any additional costs. Your insurer decides coverage." },
     ],
-    form: { heading: "Request a leak visit", sub: "Four quick fields. We confirm a time by call or text.", cta: "Request My Leak Visit" },
+    form: { heading: "Request a free roof assessment", sub: "For non-emergency visits. We’ll confirm a time by call or text.", cta: "Request My Free Assessment" },
     steps: [
-      { title: "Tell us about the leak", text: "Send the form or call. If water is coming in, move belongings and catch the water. Please stay off the roof." },
-      { title: "We find the cause", text: "We check shingles, flashing, pipe boots and the area around the leak, with photos." },
-      { title: "You get a written price", text: "It says what we’ll repair, what isn’t included and what it costs." },
-      { title: "You decide", text: "Repair it with us, take the photos to someone else, or wait." },
+      { title: "Tell us what changed", text: "When we call, tell us when the stain first appeared and whether it has grown." },
+      { title: "Look beyond the leak", text: "We photograph visible damage and check the surrounding shingles. Some leaks take more than one visit to trace." },
+      { title: "Compare the options", text: "If a simple repair is enough, we’ll tell you so you can hire a repair contractor. If replacement makes more sense, we’ll explain why." },
+      { title: "Take the report", text: "Keep your photos and written findings. If your roof qualifies, review the scope, price and exclusions before deciding." },
     ],
-    note: "Serving Macon, Warner Robins, Centerville, Bonaire, Perry and Byron. Some leaks need more than one visit to trace, and some roofs are past repair. We don’t handle insurance claims for you.",
+    note: "Serving Macon, Warner Robins, Centerville, Bonaire, Perry and Byron.",
   }}>
     <section className="pad mist" aria-labelledby="leak-guide">
       <div className="wrap qsplit">
@@ -57,11 +57,12 @@ export default function Page() {
       <div className="wrap qsplit">
         <div className="shead">
           <span className="eyebrow">Repair or replace</span>
-          <h2 id="repair-decision">Would a repair solve the problem?</h2>
+          <h2 id="repair-decision">Where does preservation fit?</h2>
           <p className="muted">
             A single failed pipe seal on an otherwise sound roof may need only a local repair.
-            Widespread wear, soft roof decking or leaks that keep returning can change that
-            recommendation. We’ll show you the photos and explain what a repair would cover.
+            When the damage is local and the surrounding shingles still have useful life,
+            repair addresses the damaged area and preservation helps care for the rest.
+            Preservation alone cannot stop a leak or rebuild damaged decking. <a href="/faq/"><u>Read the preservation FAQ</u></a>
           </p>
         </div>
         <div className="shead">
@@ -73,7 +74,7 @@ export default function Page() {
             Please stay off the roof. You can request a visit without photos.
           </p>
           <div className="qcheck">
-            <div><a className="btn btn-g" href="#request">Request My Leak Visit</a></div>
+            <div><a className="btn btn-g" href="#request">Request My Free Assessment</a></div>
             <div><a className="btn btn-o" href="/second-opinion">Get a Second Opinion</a></div>
           </div>
         </div>

@@ -14,9 +14,9 @@ export default function Footer() {
  <p class="fdesc">Protect what protects your home. Advanced roof preservation, an honest Roof Health Assessment™, and documentation you keep.</p>
  ${phoneRow}
  </div>
- <div><h5>Homeowners</h5><a href="/#what-is-elytra-shield">Roof Preservation</a><a href="/#qualify">Is My Roof a Candidate?</a><a href="/roof-insurance/">Roof &amp; Insurance</a><a href="/learning-center/roof-preservation-vs-replacement/">Cost vs. Replacement</a></div>
+ <div><h5>Homeowners</h5><a href="/roof-repair">Roof Repair &amp; Preservation</a><a href="/#what-is-elytra-shield">Roof Preservation</a><a href="/#qualify">Is My Roof a Candidate?</a><a href="/roof-insurance/">Roof &amp; Insurance</a><a href="/learning-center/roof-preservation-vs-replacement/">Cost vs. Replacement</a></div>
  <div><h5>Commercial</h5><a href="/learning-center/">Roof Asset Management</a><a href="/learning-center/roof-preservation-vs-replacement/">Restore vs. Replace</a><a href="/book">Request Assessment</a></div>
- <div><h5>Company</h5><a href="/learning-center/">Learning Center</a><a href="/roof-health-score/">The Roof Health Assessment™</a><a href="/sample-report">Sample Report</a><a href="/book">Free Assessment</a></div>
+ <div><h5>Company</h5><a href="/faq/">Frequently Asked Questions</a><a href="/learning-center/">Learning Center</a><a href="/roof-health-score/">The Roof Health Assessment™</a><a href="/sample-report">Sample Report</a><a href="/book">Free Assessment</a></div>
  </div>
  <div class="fbot">
  <span>© 2026 Elytra Shield. All rights reserved. Elytra Shield is an independent roof-preservation service and is not affiliated with any shingle or product manufacturer.</span>

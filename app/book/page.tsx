@@ -31,7 +31,7 @@ export default function BookPage() {
             <ul className="qcheck">
               <li>
                 <span className="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6L9 17l-5-5" /></svg></span>
-                <div><b>Free and no obligation</b> — no subscription, no pressure, no second visit required.</div>
+                <div><b>Free and no obligation</b> — we offer repair and preservation together for eligible roofs. We don’t offer standalone repairs.</div>
               </li>
               <li>
                 <span className="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6L9 17l-5-5" /></svg></span>
@@ -63,7 +63,7 @@ export default function BookPage() {
               Schedule your free assessment
             </div>
             <div className="muted" style={{ fontSize: ".82rem", marginBottom: 14 }}>
-              Three quick fields — we confirm your window by call or text.
+              Four quick fields — we confirm your window by call or text.
             </div>
             <AssessmentForm />
           </div>
