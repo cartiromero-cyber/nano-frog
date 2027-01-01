@@ -19,7 +19,7 @@ export default function Header({ solid = false }: { solid?: boolean }) {
  <a class="nl" href="/#score">Roof Health Assessment</a>
  <a class="nl" href="/#learn">Learning Center</a>
  ${phoneLink}
- <a class="btn btn-g" href="/book">Schedule Free Assessment</a>
+ <a class="btn btn-g" href="/book">${solid ? "Schedule Free Assessment" : "Request Free Assessment"}</a>
  </nav>
  </div>
 ` }}

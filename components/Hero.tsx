@@ -9,46 +9,15 @@ export default function Hero() {
  <div>
  <span class="eyebrow lt">Protect What Protects Your Home.™</span>
  <h1>Keep the roof <em>that you already have.</em></h1>
- <p class="sub">A leak in one room. A quote for a whole new roof. We’ll show you whether repair and preservation make sense for your home.</p>
- <p class="sub">Serving Middle Georgia, including Macon and Warner Robins. We offer one combined plan for eligible shingle roofs. No standalone repairs or emergency dispatch.</p>
+ <p class="sub">A leak in one room. A quote for a whole new roof. How do you know what actually needs fixing?</p>
+ <p class="sub">Elytra Shield offers free roof assessments in Middle Georgia. We’ll show you what we find on your asphalt shingle roof and explain your options in writing.</p>
+ <p class="urgent"><strong>Before you pay for a whole new roof,</strong> let’s see how much of yours we can save.</p>
  <div class="cta-row">
- <a class="btn btn-g btn-pulse" href="/book">Request My Free Assessment
+ <a class="btn btn-g btn-pulse" href="/book">Request Free Assessment
  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
  <a class="btn btn-o" href="/sample-report">See a Sample Report</a>
  </div>
- <div class="htrust">
- <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Photos of the problem area</span>
- <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Your Roof Health Score™</span>
- <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> A written report you keep, even if you hire someone else</span>
- </div>
- </div>
- <div class="reveal">
- <div class="scorecard" id="heroScore">
- <div class="sc-top"><span class="sc-brand">Roof Health Assessment™</span><span class="sc-tag">Example</span></div>
- <div class="gauge-wrap">
- <div class="gauge">
- <svg width="150" height="150" viewBox="0 0 150 150">
- <circle cx="75" cy="75" r="64" fill="none" stroke="rgba(255,255,255.12)" stroke-width="12"/>
- <circle class="gauge-arc" cx="75" cy="75" r="64" fill="none" stroke="var(--score)" stroke-width="12" stroke-linecap="round" stroke-dasharray="402" stroke-dashoffset="402"/>
- </svg>
- <div class="gval"><span class="gnum" data-count="78">0</span><span class="gden">/ 100</span></div>
- </div>
- <div>
- <div class="sc-statpill">Likely Preservation Candidate</div>
- <div class="sc-note">Example only — official score requires inspection.</div>
- </div>
- </div>
- <div class="sc-factors" id="heroFactors">
- <div class="factor"><span class="fl">Roof age</span><span class="bar"><i data-w="62"></i></span><span class="fv">Moderate</span></div>
- <div class="factor"><span class="fl">Granule condition</span><span class="bar"><i data-w="74"></i></span><span class="fv">Fair</span></div>
- <div class="factor"><span class="fl">Flexibility</span><span class="bar"><i data-w="80"></i></span><span class="fv">Good</span></div>
- <div class="factor"><span class="fl">Leak history</span><span class="bar"><i data-w="88"></i></span><span class="fv">None noted</span></div>
- <div class="factor"><span class="fl">Ventilation</span><span class="bar"><i data-w="70"></i></span><span class="fv">Fair</span></div>
- </div>
- </div>
- </div>
- </div>
- </div>
+ </div><div class="nfwhat hero-shield" aria-hidden="true"><div class="nf-panel"><svg class="nf-net" viewBox="-45 -50 430 480" aria-hidden="true"><defs><linearGradient id="nfShieldG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ED957"/><stop offset="1" stop-color="#39B54A"/></linearGradient></defs><g class="nf-edges"><line class="nf-edge" x1="170.0" y1="38.0" x2="263.3" y2="76.7" style="--len:101.0px;transition-delay:0.25s;animation-delay:1.2s"/><line class="nf-edge" x1="263.3" y1="76.7" x2="302.0" y2="170.0" style="--len:101.0px;transition-delay:0.272s;animation-delay:1.21s"/><line class="nf-edge" x1="302.0" y1="170.0" x2="263.3" y2="263.3" style="--len:101.0px;transition-delay:0.294s;animation-delay:1.22s"/><line class="nf-edge" x1="263.3" y1="263.3" x2="170.0" y2="302.0" style="--len:101.0px;transition-delay:0.316s;animation-delay:1.23s"/><line class="nf-edge" x1="170.0" y1="302.0" x2="76.7" y2="263.3" style="--len:101.0px;transition-delay:0.338s;animation-delay:1.24s"/><line class="nf-edge" x1="76.7" y1="263.3" x2="38.0" y2="170.0" style="--len:101.0px;transition-delay:0.36s;animation-delay:1.25s"/><line class="nf-edge" x1="38.0" y1="170.0" x2="76.7" y2="76.7" style="--len:101.0px;transition-delay:0.382s;animation-delay:1.26s"/><line class="nf-edge" x1="76.7" y1="76.7" x2="170.0" y2="38.0" style="--len:101.0px;transition-delay:0.404s;animation-delay:1.27s"/><line class="nf-edge" x1="219.5" y1="120.5" x2="219.5" y2="219.5" style="--len:99.0px;transition-delay:0.426s;animation-delay:1.28s"/><line class="nf-edge" x1="219.5" y1="219.5" x2="120.5" y2="219.5" style="--len:99.0px;transition-delay:0.448s;animation-delay:1.29s"/><line class="nf-edge" x1="120.5" y1="219.5" x2="120.5" y2="120.5" style="--len:99.0px;transition-delay:0.47s;animation-delay:1.3s"/><line class="nf-edge" x1="120.5" y1="120.5" x2="219.5" y2="120.5" style="--len:99.0px;transition-delay:0.492s;animation-delay:1.31s"/><line class="nf-edge" x1="219.5" y1="120.5" x2="170.0" y2="170.0" style="--len:70.0px;transition-delay:0.514s;animation-delay:1.32s"/><line class="nf-edge" x1="219.5" y1="219.5" x2="170.0" y2="170.0" style="--len:70.0px;transition-delay:0.536s;animation-delay:1.33s"/><line class="nf-edge" x1="120.5" y1="219.5" x2="170.0" y2="170.0" style="--len:70.0px;transition-delay:0.558s;animation-delay:1.34s"/><line class="nf-edge" x1="120.5" y1="120.5" x2="170.0" y2="170.0" style="--len:70.0px;transition-delay:0.58s;animation-delay:1.35s"/><line class="nf-edge" x1="170.0" y1="38.0" x2="219.5" y2="120.5" style="--len:96.2px;transition-delay:0.602s;animation-delay:1.36s"/><line class="nf-edge" x1="263.3" y1="76.7" x2="219.5" y2="120.5" style="--len:62.0px;transition-delay:0.624s;animation-delay:1.37s"/><line class="nf-edge" x1="302.0" y1="170.0" x2="219.5" y2="219.5" style="--len:96.2px;transition-delay:0.646s;animation-delay:1.38s"/><line class="nf-edge" x1="263.3" y1="263.3" x2="219.5" y2="219.5" style="--len:62.0px;transition-delay:0.668s;animation-delay:1.39s"/><line class="nf-edge" x1="170.0" y1="302.0" x2="120.5" y2="219.5" style="--len:96.2px;transition-delay:0.69s;animation-delay:1.4s"/><line class="nf-edge" x1="76.7" y1="263.3" x2="120.5" y2="219.5" style="--len:62.0px;transition-delay:0.712s;animation-delay:1.41s"/><line class="nf-edge" x1="38.0" y1="170.0" x2="120.5" y2="120.5" style="--len:96.2px;transition-delay:0.734s;animation-delay:1.42s"/><line class="nf-edge" x1="76.7" y1="76.7" x2="120.5" y2="120.5" style="--len:62.0px;transition-delay:0.756s;animation-delay:1.43s"/><line class="nf-edge" x1="170.0" y1="38.0" x2="170.0" y2="170.0" style="--len:132.0px;transition-delay:0.778s;animation-delay:1.44s"/><line class="nf-edge" x1="302.0" y1="170.0" x2="170.0" y2="170.0" style="--len:132.0px;transition-delay:0.8s;animation-delay:1.45s"/><line class="nf-edge" x1="170.0" y1="302.0" x2="170.0" y2="170.0" style="--len:132.0px;transition-delay:0.822s;animation-delay:1.46s"/><line class="nf-edge" x1="38.0" y1="170.0" x2="170.0" y2="170.0" style="--len:132.0px;transition-delay:0.844s;animation-delay:1.47s"/></g><g><circle class="nf-halo" cx="170.0" cy="38.0" r="12" style="animation-delay:1.1s"/><circle class="nf-halo" cx="263.3" cy="76.7" r="12" style="animation-delay:1.15s"/><circle class="nf-halo" cx="302.0" cy="170.0" r="12" style="animation-delay:1.2s"/><circle class="nf-halo" cx="263.3" cy="263.3" r="12" style="animation-delay:1.25s"/><circle class="nf-halo" cx="170.0" cy="302.0" r="12" style="animation-delay:1.3s"/><circle class="nf-halo" cx="76.7" cy="263.3" r="12" style="animation-delay:1.35s"/><circle class="nf-halo" cx="38.0" cy="170.0" r="12" style="animation-delay:1.4s"/><circle class="nf-halo" cx="76.7" cy="76.7" r="12" style="animation-delay:1.45s"/><circle class="nf-halo" cx="219.5" cy="120.5" r="11" style="animation-delay:1.5s"/><circle class="nf-halo" cx="219.5" cy="219.5" r="11" style="animation-delay:1.55s"/><circle class="nf-halo" cx="120.5" cy="219.5" r="11" style="animation-delay:1.6s"/><circle class="nf-halo" cx="120.5" cy="120.5" r="11" style="animation-delay:1.65s"/><circle class="nf-halo" cx="170.0" cy="170.0" r="14" style="animation-delay:1.7s"/></g><g><circle class="nf-node" cx="170.0" cy="38.0" r="9" style="transition-delay:0.0s"/><circle class="nf-node" cx="263.3" cy="76.7" r="9" style="transition-delay:0.035s"/><circle class="nf-node" cx="302.0" cy="170.0" r="9" style="transition-delay:0.07s"/><circle class="nf-node" cx="263.3" cy="263.3" r="9" style="transition-delay:0.105s"/><circle class="nf-node" cx="170.0" cy="302.0" r="9" style="transition-delay:0.14s"/><circle class="nf-node" cx="76.7" cy="263.3" r="9" style="transition-delay:0.175s"/><circle class="nf-node" cx="38.0" cy="170.0" r="9" style="transition-delay:0.21s"/><circle class="nf-node" cx="76.7" cy="76.7" r="9" style="transition-delay:0.245s"/><circle class="nf-node" cx="219.5" cy="120.5" r="8" style="transition-delay:0.28s"/><circle class="nf-node" cx="219.5" cy="219.5" r="8" style="transition-delay:0.315s"/><circle class="nf-node" cx="120.5" cy="219.5" r="8" style="transition-delay:0.35s"/><circle class="nf-node" cx="120.5" cy="120.5" r="8" style="transition-delay:0.385s"/><circle class="nf-node" cx="170.0" cy="170.0" r="11" style="transition-delay:0.42s"/></g><path class="nf-shield" pathLength="1" d="M170 6 C122 -10 52 -18 -16 -12 C-26 88 -18 178 4 238 C30 310 96 364 170 396 C244 364 310 310 336 238 C358 178 366 88 356 -12 C288 -18 218 -10 170 6 Z"/></svg></div></div></div></div>
 ` }}
  />
  );
