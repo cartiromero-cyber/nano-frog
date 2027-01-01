@@ -25,6 +25,6 @@ export default function Page() {
       { title: "You get the answer in writing", text: "If we agree you need a new roof, we’ll say so." },
       { title: "You choose what to do", text: "There’s no obligation, and you can use any contractor." },
     ],
-    note: <>We sell a combined repair and preservation plan for eligible roofs. We don’t offer standalone repairs. That’s why you get the photos and can read <a href="/how-we-score" style={{ color: "var(--green)", fontWeight: 600 }}>how we score roofs</a>. This is a visual assessment, not an engineering report.</>,
+    note: <>If your roof qualifies, we may recommend a combined repair and preservation plan. We don’t offer standalone repairs. You can review the photos and see <a href="/how-we-score" style={{ color: "var(--green)", fontWeight: 600 }}>how we score roofs</a>. This is a visual assessment, not an engineering report.</>,
   }} />;
 }

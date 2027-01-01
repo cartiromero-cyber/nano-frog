@@ -14,7 +14,7 @@ export default function ElytraShieldDifference() {
  <div class="dcard reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="8" r="2"/><circle cx="17" cy="6" r="2"/><circle cx="14" cy="16" r="2"/><path d="M8 8h7M16 8l-2 6"/></svg></div><h3 id="what-is-elytra-shield">Preservation</h3><p>Preservation is care for shingles that still have useful life. It can’t fix a leak or repair damaged decking.</p></div>
  <div class="dcard reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></div><h3 id="preserve-first">Replacement</h3><p>Replacement may make sense when damage is widespread. We’ll point out the findings behind that recommendation.</p></div>
  </div>
- <p class="availability">Our combined repair and preservation plan is still under review and isn’t available to book.</p></div>
+ <p class="availability">If your roof qualifies, we’ll show you how a combined repair and preservation plan could help you keep the roof you already have.</p></div>
 ` }}
  />
  );

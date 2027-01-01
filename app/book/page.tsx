@@ -31,7 +31,7 @@ export default function BookPage() {
             <ul className="qcheck">
               <li>
                 <span className="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6L9 17l-5-5" /></svg></span>
-                <div><b>Free and no obligation</b> — we offer repair and preservation together for eligible roofs. We don’t offer standalone repairs.</div>
+                <div><b>Free and no obligation</b> — if your roof qualifies, we’ll walk you through a combined repair and preservation plan. We don’t offer standalone repairs.</div>
               </li>
               <li>
                 <span className="yes"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round"><path d="M20 6L9 17l-5-5" /></svg></span>

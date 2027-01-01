@@ -15,7 +15,7 @@ export default function Page() {
     intro: "Does the same ceiling stain come back every time it rains? Before you commit to a new roof, let’s look at where water may be getting in and how much of the roof is still sound.",
     points: [
       { bold: "Water coming in now?", text: "Seek immediate local help. We don’t provide emergency dispatch. Don’t wait for a form reply." },
-      { bold: "One combined plan.", text: "For eligible asphalt shingle roofs, we pair targeted repair with preservation of the existing shingles. We don’t sell repairs separately." },
+      { bold: "One combined plan.", text: "If your roof qualifies, we’ll explain how a combined plan would address the damaged area and care for the surrounding shingles. We don’t offer standalone repairs." },
       { bold: "A written second opinion.", text: "Bring your insurer’s repair estimate or a replacement quote. We’ll compare it with the photos and explain any additional costs. Your insurer decides coverage." },
     ],
     form: { heading: "Request a free roof assessment", sub: "For non-emergency visits. We’ll confirm a time by call or text.", cta: "Request My Free Assessment" },

@@ -19,7 +19,7 @@ export const faq: FaqItem[] = [
   },
   {
     "q": "Do you offer repairs by themselves?",
-    "a": "No. We offer one combined repair and preservation plan for qualifying roofs. If you only need a small repair, we’ll say so and you can take the findings to a repair contractor."
+    "a": "No. We start with a free homeowner assessment. If your roof qualifies, we may recommend a combined repair and preservation plan. If a small repair is enough, you can take our photos and written findings to a repair contractor."
   },
   {
     "q": "Can I wait if the roof looks fine?",
