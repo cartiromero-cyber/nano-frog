@@ -15,12 +15,17 @@ export function trackEvent(name: string, props: Props = {}): void {
 }
 
 export function trackFormSubmit(form: string, reference?: string): void {
-  trackEvent("form_submit", { form });
-  // Google Ads conversion: fires only after the server confirmed the lead was saved.
-  // The reference de-duplicates repeats; it contains no personal information.
-  const sendTo = process.env.NEXT_PUBLIC_ADS_LEAD_CONVERSION; // e.g. AW-123456789/AbCdEf
-  if (typeof window !== "undefined" && sendTo && typeof (window as any).gtag === "function")
-    (window as any).gtag("event", "conversion", { send_to: sendTo, transaction_id: reference });
+  if (typeof window === "undefined" || (form === "assessment" && !reference)) return;
+  try {
+    const sendTo = process.env.NEXT_PUBLIC_ADS_LEAD_CONVERSION;
+    const tag = (window as any).gtag;
+    if (form === "assessment" && reference && sendTo && typeof tag === "function") {
+      tag("event", "conversion", { send_to: sendTo, transaction_id: reference });
+    }
+    trackEvent("form_submit", { form });
+  } catch {
+    // Tracking failures must never prompt a homeowner to resubmit a saved lead.
+  }
 }
 export const trackCallClick = () => trackEvent("click_to_call");
 export const trackCtaClick = (label: string) => trackEvent("cta_click", { label });

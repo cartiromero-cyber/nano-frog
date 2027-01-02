@@ -1,3 +1,4 @@
+import GoogleTag from "@/components/GoogleTag";
 import type { Metadata } from "next";
 import LandingPage from "@/components/LandingPage";
 import { CAMPAIGN_PAGES_PUBLIC } from "@/content/site";
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <LandingPage c={{
+  return <><GoogleTag /><LandingPage c={{
     eyebrow: "Roof leak repair & preservation · Middle Georgia",
     title: "Keep the roof that you already have.",
     intro: "Does the same ceiling stain come back every time it rains? Before you commit to a new roof, let’s look at where water may be getting in and how much of the roof is still sound.",
@@ -80,5 +81,5 @@ export default function Page() {
         </div>
       </div>
     </section>
-  </LandingPage>;
+  </LandingPage></>;
 }

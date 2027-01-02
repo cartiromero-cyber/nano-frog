@@ -1,5 +1,6 @@
 import "./seven.css";
 import Script from "next/script";
+import GoogleTag from "@/components/GoogleTag";
 import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import ProblemSection from "@/components/ProblemSection";
@@ -23,6 +24,7 @@ export const metadata = {
 export default function HomePage() {
   return (
     <>
+      <GoogleTag />
       <Header />
       <main className="seven">
       <Hero />

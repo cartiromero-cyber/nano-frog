@@ -1,3 +1,4 @@
+import GoogleTag from "@/components/GoogleTag";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
 export default function BookPage() {
   return (
     <>
+      <GoogleTag />
       <Header solid />
       <section className="pad mist" id="book" style={{ paddingTop: 150 }}>
         <div className="wrap qsplit">

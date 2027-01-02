@@ -1,3 +1,4 @@
+import GoogleTag from "@/components/GoogleTag";
 import type { Metadata } from "next";
 import LandingPage from "@/components/LandingPage";
 import { CAMPAIGN_PAGES_PUBLIC } from "@/content/site";
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default function Page() {
-  return <LandingPage c={{
+  return <><GoogleTag /><LandingPage c={{
     eyebrow: "Replacement second opinion · Middle Georgia",
     title: "Told you need a new roof? Get a second look first.",
     intro: "Sometimes replacement is the right call. Sometimes it isn’t. We photograph your roof, score its condition, and tell you in writing which one we think it is and why.",
@@ -26,5 +27,5 @@ export default function Page() {
       { title: "You choose what to do", text: "There’s no obligation, and you can use any contractor." },
     ],
     note: <>If your roof qualifies, we may recommend a combined repair and preservation plan. We don’t offer standalone repairs. You can review the photos and see <a href="/how-we-score" style={{ color: "var(--green)", fontWeight: 600 }}>how we score roofs</a>. This is a visual assessment, not an engineering report.</>,
-  }} />;
+  }} /></>;
 }

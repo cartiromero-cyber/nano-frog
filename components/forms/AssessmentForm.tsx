@@ -50,7 +50,7 @@ export default function AssessmentForm({ cta = "Book My Free Assessment" }: { ct
         method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload),
       });
       const data = await res.json();
-      if (data.ok) {
+      if (res.ok && data.ok) {
         setStatus("ok"); setMsg(data.message || ""); setReference(data.reference || "");
         trackFormSubmit("assessment", data.reference);
       } else {
